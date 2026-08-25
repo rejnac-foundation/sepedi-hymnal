@@ -4,7 +4,7 @@ The repository contains all the 303 Kreste Ka Kopelo hymnal lyrics in Sepedi lan
 
 Disclosure: The lyrics were prepared on VideoPsalm Church Presentation software (open-source), exported in its native (.vpc) format, and extracted as (.Json) file.
 
-Kreste Ka Kopelo is part of several other SDA music lyrics under refinement in different languages. 
+Kreste Ka Kopelo database is part of several other SDA music lyrics under refinement in different languages. 
 
 # Mission
 Enhancing Adventist worship in local languages.
